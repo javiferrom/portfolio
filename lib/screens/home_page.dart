@@ -4,10 +4,8 @@ import 'package:portfolio/sections/about_section.dart';
 import 'package:portfolio/sections/contact_section.dart';
 import 'package:portfolio/sections/experience_section.dart';
 import 'package:portfolio/sections/hero_section.dart';
-import 'package:portfolio/sections/projects_section.dart';
 import 'package:portfolio/sections/tech_section.dart';
 
-import '../sections/hero_section.dart';
 
 class HomePage extends StatelessWidget {
   final bool isDarkMode;
